@@ -92,3 +92,109 @@
   color: gray;
   font-size: 14px;
 }
+@media (max-width: 900px)and (min-width: 600px) {
+  .navbar{
+    margin-bottom: 30px;
+  }
+  .grid-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    
+  }
+  .heading{
+    max-width: 100%;
+   
+  }
+  .footer {
+    max-width: 100%;
+    
+  }
+  
+}
+@media (max-width: 600px) and (min-width: 300px) {
+   .navbar {
+    
+    margin-bottom: 30px;
+  }
+  .navbar-1 {
+    font-size: 16px;
+    margin-left: 10px;
+  }
+  .navbar-a {
+     
+    font-size: 16px;
+    margin-left: 10px;
+  }
+  .grid-container {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    
+  }
+  .heading {
+    
+    font-size: 16px;
+  }
+  .footer {
+    
+    font-size: 16px;
+  }
+  .main-heading {
+    font-size: 22px;
+  }
+  .secondary-heading {
+    font-size: 16px;
+  }
+ 
+  .img {
+    font-size: 24px;
+    
+  }
+  
+  .text {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 300px) and (min-width: 10px) {
+   .navbar {
+    
+    margin-bottom: 10px;
+  }
+  .navbar-1 {
+    font-size: 6px;
+    margin-left: 2px;
+  }
+  .navbar-a {
+
+    font-size: 6px;
+    margin-left: 2px;
+  }
+  .grid-container {
+    grid-template-columns: 1fr;
+    gap: 2px;
+    
+  }
+  .heading {
+
+    font-size: 6px;
+  }
+  .footer {
+
+    font-size: 6px;
+  }
+  .main-heading {
+    font-size: 10px;
+  }
+  .secondary-heading {
+    font-size: 6px;
+  }
+ 
+  .img {
+    font-size: 14px;
+    
+  }
+  
+  .text {
+    font-size: 6px;
+  }
+}
